@@ -107,7 +107,6 @@ def borrar_carrera():
   else:
     carreras.pop(codigoAborrar)
     print("Se elimino la carrera:", codigoAborrar)
-  
 
 def mostrar_carreras():
   print("\n===CARRERAS===")
