@@ -1,3 +1,6 @@
+from utils import obtenerEntero
+from mediciones import agregarMedicion
+
 meteoreologia = {
   "San Pedro Sula": {
     "temperatura": 30,
@@ -10,6 +13,17 @@ meteoreologia = {
     "humedad": 50
   }
 }
+
+option = -1
+while(option!=0):
+  print("====MENU===")
+  print("1. Registrar medicion")
+
+  option = obtenerEntero()
+
+  match option:
+    case 1:
+      agregarMedicion()
 
 # Instrucciones crear el siguiente menu
 # 1. Registrar medicion
