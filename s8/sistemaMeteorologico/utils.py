@@ -1,8 +1,8 @@
 def f_to_c(fah):
-  return (fah - 32) * 5/9
+  return (fah - 32) * (5/9)
 
 def c_to_f(cel):
-  return (cel * 9/5) + 32 
+  return (cel * (9/5)) + 32 
 
 def obtenerEntero(message):
   while(True):
@@ -32,7 +32,7 @@ def obtenerTexto(message):
       print("\nERROR: El texto no puede ser vacio.")
   return name
 
-def esTemperaturaValida(temp, min, max):
+def estaDentroDelRango(temp, min, max):
   if temp >= min and temp <= max:
     return True
   else:

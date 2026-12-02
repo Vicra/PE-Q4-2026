@@ -1,5 +1,5 @@
 from utils import obtenerEntero
-from mediciones import agregarMedicion
+from mediciones import agregarMedicion, mostrarMediciones
 
 meteoreologia = {
   "San Pedro Sula": {
@@ -18,13 +18,16 @@ option = -1
 while(option!=0):
   print("====MENU===")
   print("1. Registrar medicion")
+  print("2. Mostrar mediciones")
   print("0. SALIR")
 
-  option = obtenerEntero("Ingrese una opcion")
+  option = obtenerEntero("Ingrese una opcion: ")
 
   match option:
     case 1:
-      agregarMedicion()
+      agregarMedicion(meteoreologia)
+    case 2:
+      mostrarMediciones(meteoreologia)
 
 # Instrucciones crear el siguiente menu
 # 1. Registrar medicion
