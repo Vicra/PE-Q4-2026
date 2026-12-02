@@ -18,8 +18,9 @@ option = -1
 while(option!=0):
   print("====MENU===")
   print("1. Registrar medicion")
+  print("0. SALIR")
 
-  option = obtenerEntero()
+  option = obtenerEntero("Ingrese una opcion")
 
   match option:
     case 1:
