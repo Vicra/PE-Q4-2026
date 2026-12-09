@@ -50,3 +50,49 @@ for i in range(len(employees)):
 
   print(f"El salario de {employees[i].name} es: {employees[i].calculateSalary()}")
 print("")
+
+
+def mostrarEmpleados():
+  print("\n====EMPLEADOS====")
+  for i in range(len(employees)):
+    print(f"El salario de {employees[i].name} es: {employees[i].calculateSalary()}")
+  print("")
+
+def agregarEmpleado():
+  print("=====AGREGAR EMPLEADO=====")
+  name = input("Ingrese el nombre del empleado:")
+  wage = float(input("Ingrese el salario base: "))
+  employeeType = 0
+  print("===Tipos de Empleados===")
+  print("1. Staff")
+  print("2. Vendedor")
+  print("3. Empleado por hora")
+  employeeType = int(input("Ingrese una opcion: "))
+
+  match employeeType:
+    case 1:
+      pass
+    case 2:
+      commission = float(input("Ingrese la comision:"))
+      employees.append(SalesPerson(name, wage, commission))
+    case 3:
+      hrsWorked = int(input("Ingrese la cantidad de hrs extra que trabajo:"))
+
+      hrRate = float(input("Ingrese cuanto cobra la hora extra:"))
+
+      employees.append(HourlyEmployee(name, wage, hrsWorked, hrRate))
+
+option = -1
+while(option !=0):
+  print("=====MENU====")
+  print("1. Ver Empleados")
+  print("2. Agregar Empleado")
+  print("3. Buscar Empleado")
+
+  option = int(input("Ingrese una opcion:"))
+
+  match option:
+    case 1:
+      mostrarEmpleados()
+    case 2:
+      agregarEmpleado()
